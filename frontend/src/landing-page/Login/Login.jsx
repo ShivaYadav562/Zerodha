@@ -34,7 +34,7 @@ function Login() {
       setMessage("Login Successful");
 
       setTimeout(() => {
-        window.location.href ="zerodha-n3zc66ttu-shivayadav562s-projects.vercel.app";
+        window.location.href ="https://zerodha-pvfv.vercel.app";
       }, 1000);
 
     } catch (error) {
