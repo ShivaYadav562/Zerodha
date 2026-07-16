@@ -221,7 +221,9 @@ app.post("/newOrder", authMiddleware, async (req, res) => {
 });
 
 
-
+console.log("URI exists:", !!process.env.MONGO_URL);
+console.log("JWT exists:", !!process.env.JWT_SECRET);
+console.log("PORT:", process.env.PORT);
 
 mongoose
   .connect(uri)
