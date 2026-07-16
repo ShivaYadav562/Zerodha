@@ -34,7 +34,7 @@ function Login() {
       setMessage("Login Successful");
 
       setTimeout(() => {
-        window.location.href = "http://localhost:5173";
+        window.location.href ="https://YOUR-DASHBOARD-URL.vercel.app";
       }, 1000);
 
     } catch (error) {
