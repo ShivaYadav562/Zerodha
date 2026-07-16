@@ -2,6 +2,7 @@ import { Routes, Route } from "react-router-dom";
 
 import HomePage from "./landing-page/home/HomePage";
 import Signup from "./landing-page/Signup/Signup";
+import Login from "./landing-page/Login/Login";
 import AboutPage from "./landing-page/about/AboutPage";
 import ProductPage from "./landing-page/products/ProductsPage";
 import PricingPage from "./landing-page/pricing/PricingPage";
@@ -19,6 +20,7 @@ function App() {
       <Routes>
         <Route path="/" element={<HomePage />} />
         <Route path="/Signup" element={<Signup />} />
+        <Route path="/login" element={<Login />} />
         <Route path="/about" element={<AboutPage />} />
         <Route path="/product" element={<ProductPage />} />
         <Route path="/pricing" element={<PricingPage />} />
